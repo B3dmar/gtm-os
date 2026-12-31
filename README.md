@@ -7,10 +7,10 @@ Open-source GTM workflow toolkit for [Claude Code](https://docs.anthropic.com/en
 ## Install
 
 ```bash
-# Install the CLI
-uv tool install gtm-os
+# Install the CLI from GitHub (this project is not published on PyPI)
+uv tool install git+https://github.com/B3dmar/gtm-os.git
 # or
-pip install gtm-os
+pip install git+https://github.com/B3dmar/gtm-os.git
 
 # Install skills for Claude Code
 gtm-os install --ai claude
